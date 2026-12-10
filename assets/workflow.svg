@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 176" role="img" aria-labelledby="title desc">
+  <title id="title">Lộ trình tìm hiểu thanh ghi Android</title>
+  <desc id="desc">Khảo sát công cụ, đối chiếu trên ELF, rồi quan sát tham số JNI và giá trị trả về trong hai ca Android độc lập.</desc>
+  <rect width="960" height="176" rx="20" fill="#101a2b"/>
+  <g fill="#182840" stroke="#354b68" stroke-width="2">
+    <rect x="24" y="24" width="272" height="128" rx="14"/>
+    <rect x="344" y="24" width="272" height="128" rx="14"/>
+    <rect x="664" y="24" width="272" height="128" rx="14"/>
+  </g>
+  <g fill="none" stroke="#77d9cb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M308 88h24m-7-7 7 7-7 7M628 88h24m-7-7 7 7-7 7"/>
+  </g>
+  <g font-family="system-ui, sans-serif">
+    <g fill="#77d9cb" font-size="17" font-weight="700"><text x="46" y="60">01  /  KHẢO SÁT</text><text x="366" y="60">02  /  THỰC HÀNH ELF</text><text x="686" y="60">03  /  ANDROID JNI</text></g>
+    <g fill="#f0f6fc" font-size="24" font-weight="700"><text x="46" y="94">Khảo sát công cụ</text><text x="366" y="94">Radare2 và Ghidra</text><text x="686" y="94">0x8 và 0x9</text></g>
+    <g fill="#c0cddd" font-size="16"><text x="46" y="122">DEX · Native · Runtime</text><text x="366" y="122">Cùng ELF, cùng tác vụ</text><text x="686" y="122">Tham số và giá trị trả về</text></g>
+  </g>
+</svg>

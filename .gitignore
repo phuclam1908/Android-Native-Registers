@@ -1,0 +1,22 @@
+# Generated or local-only data
+/local/
+/results/
+/logs/
+/captures/
+.env
+.env.*
+*.log
+*.pcap
+*.pcapng
+*.apk
+*.aab
+*.dex
+*.so
+*.elf
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.swp
+.DS_Store
+Thumbs.db
